@@ -2,7 +2,7 @@
 
 ## Technical Documentation:
 
-**Libraries: **
+** Libraries: **
 
 * [Dexie.js - A Minimalistic Wrapper for IndexedDB](http://dexie.org/): For interaction with the database
 * [Vue.js - Reactive Components for Modern Web Interfaces](https://vuejs.org/)
